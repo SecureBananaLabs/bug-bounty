@@ -1,0 +1,152 @@
+{
+  "generatedAt": "2026-11-30T08:29:48.141Z",
+  "config": {
+    "durationMs": 1500,
+    "concurrency": 8
+  },
+  "results": [
+    {
+      "endpoint": "GET /health",
+      "requests": 2200,
+      "rps": 1464.9,
+      "errorRatePct": 0,
+      "rateLimited429": 2000,
+      "ttfbP50Ms": 4.69,
+      "p50Ms": 4.7,
+      "p95Ms": 8.57,
+      "p99Ms": 14.62
+    },
+    {
+      "endpoint": "POST /api/auth/login",
+      "requests": 1882,
+      "rps": 1253.1,
+      "errorRatePct": 0,
+      "rateLimited429": 1882,
+      "ttfbP50Ms": 5.69,
+      "p50Ms": 5.7,
+      "p95Ms": 9.75,
+      "p99Ms": 15.44
+    },
+    {
+      "endpoint": "GET /api/users/me",
+      "requests": 2664,
+      "rps": 1774.6,
+      "errorRatePct": 0,
+      "rateLimited429": 2664,
+      "ttfbP50Ms": 4.14,
+      "p50Ms": 4.15,
+      "p95Ms": 7.1,
+      "p99Ms": 8.6
+    },
+    {
+      "endpoint": "GET /api/jobs",
+      "requests": 2620,
+      "rps": 1744.6,
+      "errorRatePct": 0,
+      "rateLimited429": 2620,
+      "ttfbP50Ms": 4.08,
+      "p50Ms": 4.09,
+      "p95Ms": 7.4,
+      "p99Ms": 10.37
+    },
+    {
+      "endpoint": "POST /api/jobs",
+      "requests": 2082,
+      "rps": 1386.9,
+      "errorRatePct": 0,
+      "rateLimited429": 2082,
+      "ttfbP50Ms": 5.05,
+      "p50Ms": 5.06,
+      "p95Ms": 10.02,
+      "p99Ms": 14.48
+    },
+    {
+      "endpoint": "POST /api/proposals",
+      "requests": 2248,
+      "rps": 1496.2,
+      "errorRatePct": 0,
+      "rateLimited429": 2248,
+      "ttfbP50Ms": 4.84,
+      "p50Ms": 4.84,
+      "p95Ms": 8.87,
+      "p99Ms": 12.86
+    },
+    {
+      "endpoint": "POST /api/payments/escrow",
+      "requests": 2296,
+      "rps": 1528.8,
+      "errorRatePct": 0,
+      "rateLimited429": 2296,
+      "ttfbP50Ms": 4.53,
+      "p50Ms": 4.54,
+      "p95Ms": 8.81,
+      "p99Ms": 12.13
+    },
+    {
+      "endpoint": "POST /api/reviews",
+      "requests": 2393,
+      "rps": 1594.5,
+      "errorRatePct": 0,
+      "rateLimited429": 2393,
+      "ttfbP50Ms": 4.51,
+      "p50Ms": 4.51,
+      "p95Ms": 8.57,
+      "p99Ms": 11.22
+    },
+    {
+      "endpoint": "POST /api/messages",
+      "requests": 2344,
+      "rps": 1560.6,
+      "errorRatePct": 0,
+      "rateLimited429": 2344,
+      "ttfbP50Ms": 4.35,
+      "p50Ms": 4.36,
+      "p95Ms": 9.66,
+      "p99Ms": 12.28
+    },
+    {
+      "endpoint": "GET /api/notifications",
+      "requests": 2343,
+      "rps": 1559.4,
+      "errorRatePct": 0,
+      "rateLimited429": 2343,
+      "ttfbP50Ms": 3.9,
+      "p50Ms": 3.9,
+      "p95Ms": 9.25,
+      "p99Ms": 17.98
+    },
+    {
+      "endpoint": "GET /api/search",
+      "requests": 4176,
+      "rps": 2782.7,
+      "errorRatePct": 0,
+      "rateLimited429": 4176,
+      "ttfbP50Ms": 2.69,
+      "p50Ms": 2.69,
+      "p95Ms": 4.18,
+      "p99Ms": 5.63
+    },
+    {
+      "endpoint": "GET /api/admin/audit-logs",
+      "requests": 4368,
+      "rps": 2910.9,
+      "errorRatePct": 0,
+      "rateLimited429": 4368,
+      "ttfbP50Ms": 2.47,
+      "p50Ms": 2.47,
+      "p95Ms": 4.03,
+      "p99Ms": 5.37
+    },
+    {
+      "endpoint": "POST /api/uploads",
+      "requests": 4048,
+      "rps": 2697.7,
+      "errorRatePct": 0,
+      "rateLimited429": 4048,
+      "ttfbP50Ms": 2.76,
+      "p50Ms": 2.77,
+      "p95Ms": 4.36,
+      "p99Ms": 5.97
+    }
+  ]
+}
