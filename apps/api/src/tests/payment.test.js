@@ -66,6 +66,18 @@ test("createPaymentIntent surfaces Stripe error messages", async () => {
   );
 });
 
+test("createPaymentIntentSchema rejects invalid (non-positive) amount before any Stripe call", async () => {
+  const { createPaymentIntentSchema } = await import("../validators/payment.js");
+  assert.equal(createPaymentIntentSchema.safeParse({ amount: 0 }).success, false);
+  assert.equal(createPaymentIntentSchema.safeParse({ amount: -500 }).success, false);
+  assert.equal(createPaymentIntentSchema.safeParse({ amount: 1.5 }).success, false);
+  assert.equal(createPaymentIntentSchema.safeParse({}).success, false);
+  // valid amount + default currency passes
+  const parsed = createPaymentIntentSchema.parse({ amount: 2500 });
+  assert.equal(parsed.amount, 2500);
+  assert.equal(parsed.currency, "usd");
+});
+
 test("createPaymentIntent throws when STRIPE_SECRET_KEY is missing", async () => {
   delete process.env.STRIPE_SECRET_KEY;
   // No override -> falls through to getStripe() which requires the env var.
