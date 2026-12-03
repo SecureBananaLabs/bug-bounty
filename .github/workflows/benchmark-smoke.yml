@@ -1,0 +1,30 @@
+name: benchmark-smoke
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install API dependencies
+        run: npm ci --prefix apps/api
+      - name: Install benchmark dependencies
+        run: npm ci --prefix benchmarks
+      - name: Smoke benchmark (low concurrency, thresholds enforced)
+        run: npm run benchmark:smoke
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-smoke-results
+          path: benchmarks/results
+          retention-days: 14

@@ -1,0 +1,23 @@
+{
+  "_comment": "p99_ms = p99 latency budget per endpoint; error_rate_pct = max share of non-2xx and socket errors. Tune against a representative machine, then keep CI honest by reviewing changes here.",
+  "health": { "p99_ms": 25, "error_rate_pct": 0 },
+  "auth.register": { "p99_ms": 150, "error_rate_pct": 1 },
+  "auth.login": { "p99_ms": 150, "error_rate_pct": 1 },
+  "auth.refresh": { "p99_ms": 150, "error_rate_pct": 1 },
+  "auth.oauth.callback": { "p99_ms": 200, "error_rate_pct": 5 },
+  "users.list": { "p99_ms": 40, "error_rate_pct": 0 },
+  "users.create": { "p99_ms": 150, "error_rate_pct": 1 },
+  "jobs.list": { "p99_ms": 40, "error_rate_pct": 0 },
+  "jobs.create": { "p99_ms": 150, "error_rate_pct": 1 },
+  "proposals.list": { "p99_ms": 40, "error_rate_pct": 0 },
+  "proposals.create": { "p99_ms": 150, "error_rate_pct": 1 },
+  "payments.create": { "p99_ms": 150, "error_rate_pct": 1 },
+  "reviews.list": { "p99_ms": 40, "error_rate_pct": 0 },
+  "reviews.create": { "p99_ms": 150, "error_rate_pct": 1 },
+  "messages.list": { "p99_ms": 40, "error_rate_pct": 0 },
+  "messages.create": { "p99_ms": 150, "error_rate_pct": 1 },
+  "notifications.list": { "p99_ms": 40, "error_rate_pct": 0 },
+  "notifications.create": { "p99_ms": 150, "error_rate_pct": 1 },
+  "search.query": { "p99_ms": 60, "error_rate_pct": 0 },
+  "admin.metrics": { "p99_ms": 60, "error_rate_pct": 0 }
+}
