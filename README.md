@@ -86,3 +86,31 @@ Prisma schema is available in `packages/db/prisma/schema.prisma` with models for
 ## Environment Variables
 
 Each app/package expects its own `.env` values for DB, auth, and integrations.
+
+### API CORS origins
+
+Set `CORS_ALLOWED_ORIGINS` to a comma-separated list of trusted frontend origins.
+Supply it through the process environment; the API does not automatically load
+`.env` files. For local development:
+
+```bash
+CORS_ALLOWED_ORIGINS=http://localhost:3000 npm run dev -w apps/api
+```
+
+For production, configure your deployment environment, for example:
+
+```bash
+NODE_ENV=production CORS_ALLOWED_ORIGINS=https://app.example.com,https://admin.example.com npm run start -w apps/api
+```
+
+Entries must be exact HTTP(S) origins, with an optional port and no trailing slash,
+path, query, fragment, credentials, wildcard, or `null`. Invalid entries fail at
+startup. Whitespace and empty list entries are ignored; duplicates are removed.
+Matching uses canonical URL origins (scheme, host, and effective port).
+
+An absent or empty list denies all requests carrying an `Origin` header in every
+environment. Unknown or malformed origins receive HTTP 403, including preflights.
+Allowed origins receive their own origin in the CORS response, with credentials
+disabled. Requests without `Origin`, such as health checks and server integrations,
+continue to work. CORS does not replace authentication: clients can omit or spoof
+the `Origin` header.
