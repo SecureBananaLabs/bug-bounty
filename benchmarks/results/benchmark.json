@@ -1,0 +1,461 @@
+{
+  "startedAt": "2026-12-08T22:24:30.736Z",
+  "target": "http://127.0.0.1:64080",
+  "opts": {
+    "host": "127.0.0.1",
+    "connections": 10,
+    "duration": 3,
+    "threshold": 500
+  },
+  "gatePassed": true,
+  "results": [
+    {
+      "endpoint": "GET /health",
+      "method": "GET",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 8,
+      "rps": {
+        "sustained": 53808,
+        "peak": 55677
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 161425
+        }
+      },
+      "totalRequests": 161425,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "GET /api/users",
+      "method": "GET",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 2,
+      "rps": {
+        "sustained": 53210.67,
+        "peak": 53581
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 159652
+        }
+      },
+      "totalRequests": 159652,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "POST /api/users",
+      "method": "POST",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 7,
+      "rps": {
+        "sustained": 42544,
+        "peak": 43397
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "201": {
+          "count": 127596
+        }
+      },
+      "totalRequests": 127596,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "GET /api/jobs",
+      "method": "GET",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 52186.67,
+        "peak": 52733
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 156585
+        }
+      },
+      "totalRequests": 156585,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "POST /api/jobs",
+      "method": "POST",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 40090.67,
+        "peak": 40572
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "201": {
+          "count": 120275
+        }
+      },
+      "totalRequests": 120275,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "GET /api/proposals",
+      "method": "GET",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 52336,
+        "peak": 52516
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 156997
+        }
+      },
+      "totalRequests": 156997,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "POST /api/proposals",
+      "method": "POST",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 42437.34,
+        "peak": 42741
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "201": {
+          "count": 127332
+        }
+      },
+      "totalRequests": 127332,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "POST /api/payments",
+      "method": "POST",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 43216,
+        "peak": 43282
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "201": {
+          "count": 129647
+        }
+      },
+      "totalRequests": 129647,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "GET /api/reviews",
+      "method": "GET",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 51514.67,
+        "peak": 53097
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 154523
+        }
+      },
+      "totalRequests": 154523,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "POST /api/reviews",
+      "method": "POST",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 2,
+      "rps": {
+        "sustained": 42256,
+        "peak": 42813
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "201": {
+          "count": 126795
+        }
+      },
+      "totalRequests": 126795,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "GET /api/messages",
+      "method": "GET",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 52186.67,
+        "peak": 53024
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 156529
+        }
+      },
+      "totalRequests": 156529,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "POST /api/messages",
+      "method": "POST",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 41722.67,
+        "peak": 42035
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "201": {
+          "count": 125176
+        }
+      },
+      "totalRequests": 125176,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "GET /api/notifications",
+      "method": "GET",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 1,
+      "rps": {
+        "sustained": 52122.67,
+        "peak": 52562
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 156367
+        }
+      },
+      "totalRequests": 156367,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "POST /api/notifications",
+      "method": "POST",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 2,
+      "rps": {
+        "sustained": 42597.34,
+        "peak": 42749
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "201": {
+          "count": 127802
+        }
+      },
+      "totalRequests": 127802,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "GET /api/search",
+      "method": "GET",
+      "authenticated": false,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 2,
+      "rps": {
+        "sustained": 48314.67,
+        "peak": 48454
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 144939
+        }
+      },
+      "totalRequests": 144939,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    },
+    {
+      "endpoint": "GET /api/admin/metrics",
+      "method": "GET",
+      "authenticated": true,
+      "connections": 10,
+      "durationSec": 3,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0,
+      "ttfbMs": {
+        "mean": 0.01
+      },
+      "latencyMaxMs": 2,
+      "rps": {
+        "sustained": 31336,
+        "peak": 31675
+      },
+      "errorRatePct": 0,
+      "statusCodes": {
+        "200": {
+          "count": 94006
+        }
+      },
+      "totalRequests": 94006,
+      "timeouts": 0,
+      "p99ThresholdMs": 500,
+      "gatePassed": true
+    }
+  ]
+}

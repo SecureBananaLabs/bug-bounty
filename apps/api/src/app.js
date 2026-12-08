@@ -1,7 +1,7 @@
 import cors from "cors";
 import express from "express";
 import helmet from "helmet";
-import { apiLimiter } from "./middleware/rateLimit.js";
+import { apiLimiter, createRateLimiter } from "./middleware/rateLimit.js";
 import { errorHandler } from "./middleware/errorHandler.js";
 import { authRoutes } from "./routes/authRoutes.js";
 import { userRoutes } from "./routes/userRoutes.js";
@@ -16,12 +16,16 @@ import { searchRoutes } from "./routes/searchRoutes.js";
 import { adminRoutes } from "./routes/adminRoutes.js";
 
 export function createApp() {
+  return createAppWith({ limiter: apiLimiter });
+}
+
+export function createAppWith({ limiter = apiLimiter } = {}) {
   const app = express();
 
   app.use(helmet());
   app.use(cors());
   app.use(express.json());
-  app.use(apiLimiter);
+  app.use(limiter);
 
   app.get("/health", (req, res) => {
     res.status(200).json({ ok: true, service: "api" });

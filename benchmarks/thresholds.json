@@ -1,0 +1,18 @@
+{
+  "GET /health": { "p99Ms": 500 },
+  "GET /api/users": { "p99Ms": 500 },
+  "POST /api/users": { "p99Ms": 500 },
+  "GET /api/jobs": { "p99Ms": 500 },
+  "POST /api/jobs": { "p99Ms": 500 },
+  "GET /api/proposals": { "p99Ms": 500 },
+  "POST /api/proposals": { "p99Ms": 500 },
+  "POST /api/payments": { "p99Ms": 500 },
+  "GET /api/reviews": { "p99Ms": 500 },
+  "POST /api/reviews": { "p99Ms": 500 },
+  "GET /api/messages": { "p99Ms": 500 },
+  "POST /api/messages": { "p99Ms": 500 },
+  "GET /api/notifications": { "p99Ms": 500 },
+  "POST /api/notifications": { "p99Ms": 500 },
+  "GET /api/search": { "p99Ms": 500 },
+  "GET /api/admin/metrics": { "p99Ms": 500 }
+}

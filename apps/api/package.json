@@ -15,5 +15,9 @@
     "jsonwebtoken": "^9.0.2",
     "multer": "^2.1.1",
     "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "autocannon": "^9.0.0",
+    "hdr-histogram-js": "^3.0.1"
   }
 }
