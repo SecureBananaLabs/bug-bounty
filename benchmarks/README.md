@@ -1,0 +1,11 @@
+# API benchmarks
+
+Run `npm run benchmark` from the repository root. The command checks the manifest against the mounted router definitions, starts the API locally on port 4010 by default, runs every method/path in `manifest.mjs`, and writes timestamped JSON and Markdown reports to `benchmarks/results/`. A newly registered API route without a manifest entry fails the command before load begins.
+
+Copy `.env.benchmark.example` to `.env.benchmark` to configure a target host or load settings for a local run. Set `BENCHMARK_BASE_URL` to use an already running local or staging server. For a remote target, provide a short-lived, dedicated admin JWT in `BENCHMARK_TOKEN`; do not use a real user token. Seed the synthetic login user configured by `BENCHMARK_LOGIN_EMAIL` and `BENCHMARK_LOGIN_PASSWORD` in the isolated staging database. Write endpoints create synthetic records, so use a disposable benchmark database. For an API server where the benchmark rate-limit bypass is needed, enable `BENCHMARK_MODE=true` only for the benchmark environment. The bypass accepts only a valid signed JWT with the `benchmark: true` claim.
+
+When no target URL is supplied, the runner creates a temporary JWT secret and benchmark token, starts `apps/api/src/server.js`, and enables benchmark mode for that child process. Registration and user creation payloads use unique synthetic email addresses so repeated requests do not collide when persistence is enabled. No database or production credentials are required by the current API placeholder services.
+
+`npm run benchmark:smoke` uses one connection and a one-second run per endpoint for CI. `benchmarks/thresholds.json` defines the p99, TTFB, error-rate and sustained-throughput limits checked by both commands. Override the full-run duration with `BENCHMARK_DURATION_SECONDS`; use `BENCHMARK_CONNECTIONS` to change concurrency.
+
+The TTFB metric is the time from request dispatch until Node receives the response headers. The suite runs a small sequential probe sample separately from the load run. Latency and request-rate percentiles come from Autocannon. Results are synthetic local or target-environment measurements and should be compared only across like-for-like environments.
