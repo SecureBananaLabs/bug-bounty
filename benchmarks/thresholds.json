@@ -1,0 +1,8 @@
+{
+  "default": {
+    "maxP99Ms": 1500,
+    "maxTtfbMs": 1000,
+    "maxErrorRatePercent": 1,
+    "minSustainedRps": 1
+  }
+}

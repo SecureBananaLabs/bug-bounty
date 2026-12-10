@@ -1,0 +1,788 @@
+{
+  "startedAt": "2026-12-09T23:57:54.076Z",
+  "target": "http://127.0.0.1:4010",
+  "runtime": {
+    "node": "v26.3.1",
+    "platform": "win32",
+    "arch": "x64",
+    "logicalCpus": 12,
+    "totalMemoryGiB": 7.34
+  },
+  "configuration": {
+    "connections": 10,
+    "durationSeconds": 10,
+    "ttfBProbeSamples": 5,
+    "smoke": false
+  },
+  "thresholds": {
+    "default": {
+      "maxP99Ms": 1500,
+      "maxTtfbMs": 1000,
+      "maxErrorRatePercent": 1,
+      "minSustainedRps": 1
+    }
+  },
+  "thresholdPass": true,
+  "results": [
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "requestBodyBytes": 86,
+      "latencyMs": {
+        "p50": 7.71,
+        "p95": 9.85,
+        "p99": 11.09
+      },
+      "requestsPerSecond": {
+        "sustained": 1255.2,
+        "peak": 1583
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 2.25,
+        "p95": 5.06,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 12552
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "requestBodyBytes": 70,
+      "latencyMs": {
+        "p50": 8.01,
+        "p95": 10.04,
+        "p99": 10.79
+      },
+      "requestsPerSecond": {
+        "sustained": 1249.37,
+        "peak": 1401
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 2.28,
+        "p95": 5.63,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 13743
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/oauth/github/callback",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 5.75,
+        "p95": 6.8,
+        "p99": 7.35
+      },
+      "requestsPerSecond": {
+        "sustained": 1770.1,
+        "peak": 1890
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 2.21,
+        "p95": 4.11,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 19471
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/refresh",
+      "requestBodyBytes": 2,
+      "latencyMs": {
+        "p50": 7.74,
+        "p95": 9.45,
+        "p99": 10.18
+      },
+      "requestsPerSecond": {
+        "sustained": 1311.55,
+        "peak": 1380
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 2.47,
+        "p95": 7.03,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 14427
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 5.51,
+        "p95": 6.62,
+        "p99": 7.13
+      },
+      "requestsPerSecond": {
+        "sustained": 1823.55,
+        "peak": 1923
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.42,
+        "p95": 3.76,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 20059
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/users/",
+      "requestBodyBytes": 116,
+      "latencyMs": {
+        "p50": 6.07,
+        "p95": 7.2,
+        "p99": 7.94
+      },
+      "requestsPerSecond": {
+        "sustained": 1609.19,
+        "peak": 1704
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.22,
+        "p95": 2.41,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 17701
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/jobs/",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 5.46,
+        "p95": 6.42,
+        "p99": 7.15
+      },
+      "requestsPerSecond": {
+        "sustained": 1844.6,
+        "peak": 1944
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.24,
+        "p95": 2.55,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 18446
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/jobs/",
+      "requestBodyBytes": 216,
+      "latencyMs": {
+        "p50": 6.22,
+        "p95": 7.48,
+        "p99": 8.67
+      },
+      "requestsPerSecond": {
+        "sustained": 1618.28,
+        "peak": 1759
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.85,
+        "p95": 5.33,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 17801
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/proposals/",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 5.35,
+        "p95": 6.51,
+        "p99": 7.29
+      },
+      "requestsPerSecond": {
+        "sustained": 1857.82,
+        "peak": 2047
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.33,
+        "p95": 3.44,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 20436
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/proposals/",
+      "requestBodyBytes": 150,
+      "latencyMs": {
+        "p50": 6.28,
+        "p95": 7.36,
+        "p99": 8.46
+      },
+      "requestsPerSecond": {
+        "sustained": 1646.82,
+        "peak": 1788
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.23,
+        "p95": 2.54,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 18115
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/payments/",
+      "requestBodyBytes": 79,
+      "latencyMs": {
+        "p50": 6.32,
+        "p95": 7.18,
+        "p99": 8.07
+      },
+      "requestsPerSecond": {
+        "sustained": 1637.46,
+        "peak": 1741
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.98,
+        "p95": 5.81,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 18012
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/reviews/",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 5.38,
+        "p95": 6.48,
+        "p99": 7.23
+      },
+      "requestsPerSecond": {
+        "sustained": 1843.55,
+        "peak": 2022
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.13,
+        "p95": 2.24,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 20279
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/reviews/",
+      "requestBodyBytes": 106,
+      "latencyMs": {
+        "p50": 6.41,
+        "p95": 7.43,
+        "p99": 8.87
+      },
+      "requestsPerSecond": {
+        "sustained": 1609.82,
+        "peak": 1722
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.32,
+        "p95": 2.87,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 17708
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/messages/",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 5.85,
+        "p95": 6.72,
+        "p99": 7.34
+      },
+      "requestsPerSecond": {
+        "sustained": 1766.46,
+        "peak": 1934
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.16,
+        "p95": 2.51,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 19431
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/messages/",
+      "requestBodyBytes": 128,
+      "latencyMs": {
+        "p50": 6.35,
+        "p95": 7.55,
+        "p99": 8.25
+      },
+      "requestsPerSecond": {
+        "sustained": 1610.55,
+        "peak": 1683
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.38,
+        "p95": 2.75,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 17716
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications/",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 5.69,
+        "p95": 6.64,
+        "p99": 7.55
+      },
+      "requestsPerSecond": {
+        "sustained": 1803,
+        "peak": 1948
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.17,
+        "p95": 2.29,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 18030
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/notifications/",
+      "requestBodyBytes": 97,
+      "latencyMs": {
+        "p50": 6.22,
+        "p95": 7.4,
+        "p99": 8.39
+      },
+      "requestsPerSecond": {
+        "sustained": 1628.46,
+        "peak": 1734
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.46,
+        "p95": 3.34,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 17913
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/uploads/",
+      "requestBodyBytes": 1307,
+      "latencyMs": {
+        "p50": 7.46,
+        "p95": 9.65,
+        "p99": 17.23
+      },
+      "requestsPerSecond": {
+        "sustained": 1315.4,
+        "peak": 1462
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 2.49,
+        "p95": 7.79,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "201": {
+          "count": 13154
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/search/?q=benchmark+software+project",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 5.41,
+        "p95": 6.94,
+        "p99": 7.8
+      },
+      "requestsPerSecond": {
+        "sustained": 1766.46,
+        "peak": 1913
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 1.23,
+        "p95": 2.81,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 19431
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/metrics",
+      "requestBodyBytes": 0,
+      "latencyMs": {
+        "p50": 7.73,
+        "p95": 9.48,
+        "p99": 10.14
+      },
+      "requestsPerSecond": {
+        "sustained": 1328.82,
+        "peak": 1520
+      },
+      "errorRatePercent": 0,
+      "errors": {
+        "non2xx": 0,
+        "connection": 0,
+        "timeout": 0,
+        "mismatch": 0
+      },
+      "ttfbMs": {
+        "mean": 2.06,
+        "p95": 6.31,
+        "samples": 5
+      },
+      "statusCodeStats": {
+        "200": {
+          "count": 14617
+        }
+      },
+      "threshold": {
+        "maxP99Ms": 1500,
+        "maxTtfbMs": 1000,
+        "maxErrorRatePercent": 1,
+        "minSustainedRps": 1
+      },
+      "thresholdPass": true
+    }
+  ]
+}
