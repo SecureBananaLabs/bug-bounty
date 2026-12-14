@@ -1,8 +1,21 @@
+import { AdminGuard } from "../../components/admin/AdminGuard";
+import { AuditLog } from "../../components/admin/AuditLog";
+import { DisputeQueue } from "../../components/admin/DisputeQueue";
+import { MetricsDashboard } from "../../components/admin/MetricsDashboard";
+import { ModerationQueue } from "../../components/admin/ModerationQueue";
+import { PlatformControls } from "../../components/admin/PlatformControls";
+import { UserManagement } from "../../components/admin/UserManagement";
+
 export default function AdminPanelPage() {
   return (
-    <section className="card">
+    <AdminGuard>
       <h2>Admin Panel</h2>
-      <p>Moderation queues, trust metrics, and platform controls are available here.</p>
-    </section>
+      <MetricsDashboard />
+      <UserManagement />
+      <ModerationQueue />
+      <DisputeQueue />
+      <PlatformControls />
+      <AuditLog />
+    </AdminGuard>
   );
 }
