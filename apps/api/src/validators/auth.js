@@ -1,12 +1,12 @@
-import { z } from "zod";
+const Joi = require('joi');
 
-export const registerSchema = z.object({
-  email: z.string().email(),
-  password: z.string().min(8),
-  role: z.enum(["client", "freelancer", "admin"]).default("client")
+const registerSchema = Joi.object({
+  email: Joi.string().email().required(),
+  password: Joi.string().min(8).required(),
+  role: Joi.string().valid('user', 'admin').required(),
+  fullName: Joi.string().trim().min(1).required()
 });
 
-export const loginSchema = z.object({
-  email: z.string().email(),
-  password: z.string().min(8)
-});
+module.exports = {
+  registerSchema
+};
