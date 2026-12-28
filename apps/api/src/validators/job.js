@@ -1,12 +1,17 @@
-import { z } from "zod";
+const Joi = require('joi');
 
-export const createJobSchema = z.object({
-  title: z.string().min(4),
-  description: z.string().min(10),
-  budgetMin: z.number().nonnegative(),
-  budgetMax: z.number().nonnegative(),
-  categoryId: z.string().min(1),
-  skills: z.array(z.string().min(1)).default([])
+const createJobSchema = Joi.object({
+  title: Joi.string().required(),
+  description: Joi.string().required(),
+  budgetMin: Joi.number().required(),
+  budgetMax: Joi.number().required().when('budgetMin', {
+    is: Joi.number(),
+    then: Joi.number().min(Joi.ref('budgetMin'))
+  }),
+  // 其他字段...
 });
 
-export const updateJobSchema = createJobSchema.partial();
+module.exports = {
+  createJobSchema,
+  // 其他验证器...
+};
