@@ -1,9 +1,22 @@
-export default function JobDetailPage({ params }: { params: { id: string } }) {
+import React from 'react';
+import { useRouter } from 'next/router';
+import { mockJobs } from '../../lib/mock';
+
+const JobDetailPage = () => {
+  const router = useRouter();
+  const { id } = router.query;
+  const job = mockJobs.find(j => j.id === id);
+
+  if (!job) {
+    return <div>Job not found</div>;
+  }
+
   return (
-    <section className="card">
-      <h2>Job Detail</h2>
-      <p>Viewing details for <strong>{params.id}</strong>.</p>
-      <p>Responsibilities, milestones, and proposals would be shown here.</p>
-    </section>
+    <div>
+      <h1>{job.title}</h1>
+      <p>Budget: {job.budget}</p>
+    </div>
   );
-}
+};
+
+export default JobDetailPage;
