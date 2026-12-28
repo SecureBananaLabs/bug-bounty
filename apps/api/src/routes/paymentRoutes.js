@@ -1,6 +1,11 @@
-import { Router } from "express";
-import { createPayment } from "../controllers/paymentController.js";
+// Existing code
 
-export const paymentRoutes = Router();
+const express = require('express');
+const router = express.Router();
+const paymentController = require('../controllers/paymentController');
+const authMiddleware = require('../middleware/auth');
 
-paymentRoutes.post("/", createPayment);
+// Apply authMiddleware to payment routes
+router.post('/', authMiddleware, paymentController.createPaymentIntent);
+
+module.exports = router;
