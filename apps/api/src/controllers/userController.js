@@ -1,10 +1,7 @@
-import { ok } from "../utils/response.js";
-import { createUser, listUsers } from "../services/userService.js";
+const registerUser = async (req, res) => {
+  const userId = Date.now().toString();
+  const token = jwt.sign({ sub: userId }, config.jwtSecret, { expiresIn: '1h' });
+  res.status(201).json({ id: userId, token });
+};
 
-export async function getUsers(req, res) {
-  return ok(res, await listUsers());
-}
-
-export async function postUser(req, res) {
-  return ok(res, await createUser(req.body), 201);
-}
+module.exports = { registerUser };
